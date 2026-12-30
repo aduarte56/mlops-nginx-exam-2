@@ -9,14 +9,14 @@ services:
       expose:
         - "8000"
 
-  mlops-sentiment-api-v2:
-      build:
-        context: .
-        dockerfile: src/api/v2/Dockerfile 
-      deploy:
-        replicas: 3
-      expose:
-        - "8000"
+ # mlops-sentiment-api-v2:
+  #    build:
+   #     context: .
+    #    dockerfile: src/api/v2/Dockerfile 
+     # deploy:
+      #  replicas: 3
+    #  expose:
+     #   - "8000"
 
   nginx:
     build:
@@ -32,7 +32,7 @@ services:
       - ./deployments/nginx/.htpasswd:/etc/nginx/.htpasswd:ro
     depends_on:
       - mlops-sentiment-api-v1
-      - mlops-sentiment-api-v2
+     # - mlops-sentiment-api-v2
 
 
   nginx_exporter:

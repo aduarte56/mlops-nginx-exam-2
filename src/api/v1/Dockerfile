@@ -5,7 +5,7 @@ WORKDIR /app
 COPY src/api/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY models/model.joblib .
+COPY model/model.joblib .
 COPY src/api/v1/main.py .
 
 EXPOSE 8000

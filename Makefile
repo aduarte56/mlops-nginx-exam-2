@@ -1,5 +1,5 @@
 build-api:
-	docker build -t mlops-sentiment-api-v1 -f ./src/api/Dockerfile .
+	docker build -t mlops-sentiment-api-v1 -f ./src/api/v1/Dockerfile .
 
 run-api:
 	docker run --rm -d --name sentiment-api -p 8000:8000 mlops-sentiment-api-v1
